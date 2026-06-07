@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-maroon-dark: #800020;
+  --color-maroon-secondary: #A52A2A;
+  --color-maroon-accent: #C04040;
+
+  /* Custom elegant dark palette matching mockup precisely */
+  --color-bg-dark: #0F1115;
+  --color-card-dark: #1A1D24;
+  --color-border-dark: #2D3139;
+  --color-border-hover: #3E434D;
+  --color-text-primary: #F8F9FA;
+  --color-text-muted: #9E9E9E;
+  --color-text-darkgray: #4B515D;
+}
+
+/* Custom styles for professional glassmorphism and theme transition effects */
+*, *::before, *::after {
+  transition: background-color 0.15s ease, border-color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+/* Glowing card backgrounds and decorative blur elements from mockups */
+.glowing-circle {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: rgba(128, 0, 32, 0.1);
+  border-radius: 9999px;
+  filter: blur(100px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.glass-shadow {
+  box-shadow: 0 8px 32px 0 rgba(128, 0, 32, 0.15);
+}
+
+.glass-surface-light {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(128, 0, 32, 0.1);
+  box-shadow: 0 4px 30px rgba(128, 0, 32, 0.05);
+}
+
+.glass-surface-dark {
+  background: #1A1D24;
+  border: 1px solid #2D3139;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Scrollbar customizations matching dark aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F1115;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2D3139;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C04040;
+}
+

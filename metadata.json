@@ -1,0 +1,6 @@
+{
+  "name": "IMM Aufklarung Teknik",
+  "description": "Sistem Informasi & Portal Administrasi Keanggotaan, Perkaderan, dan Manajemen Organisasi IMM Komisariat Aufklarung Teknik",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
